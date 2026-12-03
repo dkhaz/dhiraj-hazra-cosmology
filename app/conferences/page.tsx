@@ -101,56 +101,63 @@ export default function ConferencesPage() {
         <p>National meetings and scientific programmes convened in Chennai.</p>
       </header>
 
-      <article className="event-feature shell">
+      <article id="cosmic-connections-2027" className="event-feature shell">
         <header className="event-feature__header">
-          <div><p className="kicker">Upcoming · second edition</p><h2>Cosmic Connections 2026</h2><p className="event-subtitle">AI/ML across cosmic scales</p></div>
-          <dl><div><dt>Dates</dt><dd>7–11 September 2026</dd></div><div><dt>Venue</dt><dd>IMSc, Chennai</dd></div><div><dt>Format</dt><dd>In person</dd></div></dl>
-        </header>
-        <div className="event-feature__body">
-          <div className="event-copy">
-            <p>The second national Cosmic Connections meeting brings researchers in cosmology from across India together around the growing role of artificial intelligence and machine learning, while retaining a broad view of the early, intermediate and late Universe.</p>
-            <h3>Programme structure</h3>
-            <p><strong>Conference · 7–9 September.</strong> Inflation, primordial perturbations, CMB and gravitational waves; dark ages, cosmic dawn, reionization and JWST; dark energy, large-scale structure, surveys, Lyman-α, 21 cm cosmology and tensions.</p>
-            <p><strong>Workshop · 10–11 September.</strong> Hands-on sessions in simulation-based inference, neural and convolutional networks, Bayesian tools, survey science and theoretical modelling.</p>
-            <p>The meeting is intended for PhD students, postdoctoral researchers and faculty. Registration closes 25 July 2026.</p>
-            <div className="event-actions"><a className="text-link" href="https://sites.google.com/imsc.res.in/cosmic-connections-2">Meeting website ↗</a><a className="quiet-link" href="https://forms.gle/ZUwugtauUbVzSVep8">Registration ↗</a></div>
+          <div>
+            <p className="kicker">Upcoming</p>
+            <h2>Cosmic Connections International 2027: Structures</h2>
           </div>
-          <aside><p className="kicker">Organizing committee</p><ul>{committee.map((name) => <li key={name}>{name}</li>)}</ul></aside>
-        </div>
-        <div className="programme-archive">
-          <details className="programme-details">
-            <summary>Conference talks and speakers</summary>
-            <div className="programme-tracks">
-              {cosmicConnections2026Tracks.map((track) => (
-                <section key={track.heading}>
-                  <h3>{track.heading}</h3>
-                  <ul>{track.talks.map(([speaker, title]) => <li key={`${speaker}-${title}`}><span>{speaker}</span><p>{title}</p></li>)}</ul>
-                </section>
-              ))}
-            </div>
-          </details>
-          <details className="programme-details">
-            <summary>Advanced workshop lecturers and topics</summary>
-            <ul className="workshop-programme">
-              {cosmicConnections2026Workshop.map(([speaker, title]) => <li key={speaker}><span>{speaker}</span><p>{title}</p></li>)}
-            </ul>
-          </details>
-        </div>
-        <a className="event-poster" href={sitePath("/conferences/cosmic-connections-2026-poster.jpg")} target="_blank" rel="noreferrer">
-          <img src={sitePath("/conferences/cosmic-connections-2026-poster.jpg")} alt="Poster for Cosmic Connections 2026: AI/ML Across Cosmic Scales" />
-        </a>
-        <div className="event-gallery event-gallery--pair">
-          <a className="event-gallery__photo" href={sitePath("/conferences/cosmic-connections-2026-conference-group.jpg")} target="_blank" rel="noreferrer">
-            <img src={sitePath("/conferences/cosmic-connections-2026-conference-group.jpg")} alt="Participants at the Cosmic Connections 2026 conference at IMSc" />
-          </a>
-          <a className="event-gallery__photo" href={sitePath("/conferences/cosmic-connections-2026-workshop-group.jpg")} target="_blank" rel="noreferrer">
-            <img src={sitePath("/conferences/cosmic-connections-2026-workshop-group.jpg")} alt="Participants at the Cosmic Connections 2026 advanced workshop at IMSc" />
-          </a>
-        </div>
+          <div>
+            <p><strong>Week 1 · Advanced School</strong><br />23–27 August 2027</p>
+            <p><strong>Week 2 · Conference</strong><br />30 August–3 September 2027</p>
+          </div>
+        </header>
       </article>
 
       <section className="event-archive shell">
         <div className="section-heading section-heading--rule"><p className="kicker">Meeting archive</p><h2>Earlier programmes</h2></div>
+        <article id="cosmic-connections-2026" className="archived-event">
+          <div className="archived-event__meta"><span>2026</span><p>7–11 September<br />Ramanujan Auditorium<br />IMSc, Chennai</p></div>
+          <div className="archived-event__copy">
+            <p className="kicker">Second edition</p>
+            <h3>Cosmic Connections 2026: AI/ML Across Cosmic Scales</h3>
+            <p>The second national meeting brought cosmologists from across India to IMSc to discuss the early, intermediate and late Universe and the role of machine learning in cosmology.</p>
+            <p><strong>Conference · 7–9 September.</strong> Talks covered inflation, the CMB and primordial gravitational waves; cosmic dawn, reionization and JWST observations; and dark energy, large-scale structure and cosmological tensions.</p>
+            <p><strong>Advanced workshop · 10–11 September.</strong> Lectures and hands-on sessions covered simulation-based inference, 21-cm emulators and machine learning for cosmological fields, large-scale structure and CMB data.</p>
+            <div className="event-actions"><a className="text-link" href="https://sites.google.com/imsc.res.in/cosmic-connections-2">Meeting website ↗</a></div>
+            <details className="archive-details"><summary>Organizing committee</summary><ul>{committee.map((name) => <li key={name}>{name}</li>)}</ul></details>
+            <div className="programme-archive">
+              <details className="programme-details">
+                <summary>Conference talks and speakers</summary>
+                <div className="programme-tracks">
+                  {cosmicConnections2026Tracks.map((track) => (
+                    <section key={track.heading}>
+                      <h4>{track.heading}</h4>
+                      <ul>{track.talks.map(([speaker, title]) => <li key={`${speaker}-${title}`}><span>{speaker}</span><p>{title}</p></li>)}</ul>
+                    </section>
+                  ))}
+                </div>
+              </details>
+              <details className="programme-details">
+                <summary>Advanced workshop lecturers and topics</summary>
+                <ul className="workshop-programme">
+                  {cosmicConnections2026Workshop.map(([speaker, title]) => <li key={speaker}><span>{speaker}</span><p>{title}</p></li>)}
+                </ul>
+              </details>
+            </div>
+            <a className="event-poster" href={sitePath("/conferences/cosmic-connections-2026-poster.jpg")} target="_blank" rel="noreferrer">
+              <img src={sitePath("/conferences/cosmic-connections-2026-poster.jpg")} alt="Poster for Cosmic Connections 2026: AI/ML Across Cosmic Scales" />
+            </a>
+            <div className="event-gallery event-gallery--pair">
+              <a className="event-gallery__photo" href={sitePath("/conferences/cosmic-connections-2026-conference-group.jpg")} target="_blank" rel="noreferrer">
+                <img src={sitePath("/conferences/cosmic-connections-2026-conference-group.jpg")} alt="Participants at the Cosmic Connections 2026 conference at IMSc" />
+              </a>
+              <a className="event-gallery__photo" href={sitePath("/conferences/cosmic-connections-2026-workshop-group.jpg")} target="_blank" rel="noreferrer">
+                <img src={sitePath("/conferences/cosmic-connections-2026-workshop-group.jpg")} alt="Participants at the Cosmic Connections 2026 advanced workshop at IMSc" />
+              </a>
+            </div>
+          </div>
+        </article>
         <article className="archived-event">
           <div className="archived-event__meta"><span>2025</span><p>28 July–1 August<br />Ramanujan Auditorium<br />IMSc, Chennai</p></div>
           <div className="archived-event__copy"><p className="kicker">First edition</p><h3>Cosmic Connections: Bridging the Early and Late Universe</h3><p>This national meeting connected inflation, the CMB and primordial gravitational waves with cosmic dawn, reionization, JWST, dark energy, galaxy surveys, 21 cm cosmology and current tensions. Its goals were to deepen collaboration, strengthen the Indian cosmology community and India’s role in global missions. Participation was in person with no registration fee; selection closed 15 May 2025.</p><p><strong>Public session:</strong> “India’s Cosmic Odyssey: From Earth to the Edge of the Universe,” 31 July 2025—covering LIGO-India, SKAO and the ECHO / CMB-BHARAT proposal, with the meeting streamed by IMSc.</p><div className="event-gallery"><a className="event-gallery__photo" href={sitePath("/conferences/cosmic-connections-2025-group.jpg")} target="_blank" rel="noreferrer"><img src={sitePath("/conferences/cosmic-connections-2025-group.jpg")} alt="Participants at Cosmic Connections 2025 at IMSc" /></a><a className="event-gallery__poster" href={sitePath("/conferences/cosmic-connections-2025-poster.jpg")} target="_blank" rel="noreferrer"><img src={sitePath("/conferences/cosmic-connections-2025-poster.jpg")} alt="Poster for Cosmic Connections 2025" /></a></div><details className="archive-details"><summary>Invited speakers</summary><ul>{cosmicConnectionsSpeakers.map((name) => <li key={name}>{name}</li>)}</ul></details><div className="event-actions"><a className="text-link" href="https://sites.google.com/imsc.res.in/cosmic-connections">Meeting website ↗</a></div></div>
